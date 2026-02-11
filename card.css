@@ -1,0 +1,39 @@
+.mai {
+    width: 400px;
+    margin: 0 auto;
+    display: flex;
+    background: lightgray;
+    border-bottom: 6px solid rgb(151, 147, 147);
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.image-container {
+    justify-content: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    padding: 10px;
+
+}
+
+.text-container {
+    justify-content: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    margin-left: 10px;
+    margin-right: 10px;
+    padding: 10px;
+    color: rgb(61, 43, 43);
+}
+
+.avatar {
+    width: 150px;
+}
+
+.p {
+    font-size: px;
+    justify-content: center;
+    align-items: center;
+}

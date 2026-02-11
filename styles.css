@@ -1,0 +1,48 @@
+.main {
+    margin-top: 100px;
+}
+
+.img {
+    display: block;
+    width: 300px;
+    margin-bottom: 10px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.input {
+    display: block;
+    border-radius: 10px;
+    border-color: rgb(184, 183, 183);
+    width: 400px;
+    margin-bottom: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 5px;
+    padding-right: 5px;
+    border-radius: 20px;
+}
+
+.btn {
+    margin-left: 5px;
+    margin-right: 5px;
+    width: 200px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    background: rgb(212, 211, 212);
+    border: none;
+    padding-top: 8px;
+    padding-bottom: 8px;
+    padding-left: 16px;
+    padding-right: 16px;
+    border-radius: 7px;
+    font-size: 14px;
+    color: #000000;
+}
+
+.btn2 {
+    display: flex;
+    justify-content: center;
+}
